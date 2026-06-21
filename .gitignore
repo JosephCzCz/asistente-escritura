@@ -1,0 +1,11 @@
+# Entornos virtuales de Python
+venv/
+__pycache__/
+
+# Variables de entorno
+.env
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
